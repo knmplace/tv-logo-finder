@@ -331,6 +331,6 @@ MIT
 
 ## Author
 
-Kyle ([@knmplace](https://github.com/knmplace))
+KNM
 
 *Assisted by Claude*
